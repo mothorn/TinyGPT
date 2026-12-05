@@ -20,3 +20,10 @@ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
+---
+
+TinyGPT is a C# port of gpt.py from https://github.com/karpathy/ng-video-lecture
+(commit 52201428ed7b46804849dea0b3ccf0de9df1a5c3), which Andrej Karpathy released
+under the MIT License. That code is used under the same terms as above:
+
+Copyright (c) Andrej Karpathy

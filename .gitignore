@@ -1,0 +1,7 @@
+bin/
+obj/
+.idea/
+*.user
+*.DotSettings.user
+.DS_Store
+input.txt
